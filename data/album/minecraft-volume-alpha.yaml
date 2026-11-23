@@ -4,11 +4,36 @@ Date Added: October 5, 2026
 Artists: 
 - C418
 Cover Artwork:
-- Artists:
+- Label: Main cover
+  Artists:
   - C418
-- Label: Physical release cover art
+- Label: Physical releases cover art
   Directory: alt
   Artists: 
+  - C418
+- Label: Back cover art
+  Directory: back
+  Artists:
+  - C418
+- Label: CD
+  Directory: cd
+  Artists: 
+  - C418
+- Label: Cassette box
+  Directory: cassette-box
+  Artists:
+  - C418
+- Label: Cassette
+  Directory: cassette
+  Artists:
+  - C418
+- Label: Green Vinyl
+  Directory: green-vinyl
+  Artists:
+  - C418
+- Label: Earth Confetti Vinyl
+  Directory: earth-confetti-vinyl
+  Artists:
   - C418
 # Art Tags:
 # - Grass Block

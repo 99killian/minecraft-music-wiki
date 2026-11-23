@@ -1,10 +1,36 @@
 Album: Minecraft - Volume Beta
 Date: November 9, 2013
 Date Added: October 5, 2026
-Cover Artists:
-- C418
 Artists:
 - C418
+Cover Artwork:
+- Label: Main cover
+  Artists:
+  - C418
+- Label: Back cover art
+  Directory: back
+  Artists:
+  - C418
+- Label: CD
+  Directory: cd
+  Artists:
+  - C418
+- Label: Warp Speed Vinyl
+  Directory: warpspeed-vinyl
+  Artists:
+  - C418
+- Label: Lenticular cover and vinyl
+  Directory: lenticular
+  Artists:
+  - C418
+- Label: Cassette box
+  Directory: cassette-box
+  Artists:
+  - C418
+- Label: Cassette
+  Directory: cassette
+  Artists:
+  - C418
 # Art Tags:
 # - Grass Block
 Wallpaper File Extension: png
