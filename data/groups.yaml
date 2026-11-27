@@ -71,6 +71,7 @@ Series:
   - "Minecraft Live: September 2026 (Original Soundtrack)"
 - Name: Trailer Scores
   Albums:
+  - "Minecraft: Shape Your World"
   - "Minecraft: The Garden Awakens"
   - "Minecraft: Spring To Life"
   - "Minecraft: Chase the Skies (Original Trailer Score)"
@@ -78,6 +79,14 @@ Series:
   - "Minecraft: Mounts of Mayhem (Original Trailer Score)"
   - "Minecraft: Chaos Cubed (Original Trailer Score)"
   - "Minecraft Dungeons II: Reveal Trailer (Original Trailer Score)"
+#- Name: Hat Films Trailer Scores
+#  Albums:
+#  - "Hat Films Presents: The Trailers Vol.1"
+#  - Marvel Minecraft Trailer
+#  - Spider-Man Minecraft Trailer
+#  - Minecraft on Xbox - TU9 Trailer
+#  - Minecon 2013 - Official Opening Theme
+#- Name: Modern Trailer Scores
 - Name: LoFi Minecraft Melodies
   Albums:
   - "Minecraft: Soothing Synths (Monolism Remix)"
@@ -104,7 +113,7 @@ Series:
   Albums:
    - Happy Ghast Song - Minecraft Live Version
    - Happy Ghast Song 
-#   - 20 Million Villager Song
+   - The 20 Million Villager Song
 - Name: Minecraft in Other Games
   Albums:
   - Pigstep (Just Dance Version)
