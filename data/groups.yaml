@@ -30,10 +30,13 @@ Series:
   - "Minecraft: Greek Mythology (Original Soundtrack)"
   - "Minecraft: Norse Mythology (Original Soundtrack)"
   - "Minecraft: Egyptian Mythology Soundtrack"
+  - "Minecraft Education: Frozen Planet II (Original Soundtrack)"
   - "Minecraft: Dungeons & Dragons (Original Soundtrack)"
+  - "Minecraft Education: Planet Earth III (Original Game Soundtrack)"
   - "Minecraft: Retro Arcade Action (Original Soundtrack)"
   - "Minecraft: Tetris (Original Soundtrack)"
   - "Minecraft: Whimsical Compilation (Original Soundtrack)"
+  - "Minecraft: Hello Kitty and Friends (Original Soundtrack)"
 - Name: Spin-Off Games
   Albums:
   - "Minecraft: Story Mode (Original Soundtrack)"
@@ -177,17 +180,17 @@ Series:
   - "Minecraft: Greek Mythology (Original Soundtrack)"
   - "Minecraft: Norse Mythology (Original Soundtrack)"
   - "Minecraft: Egyptian Mythology Soundtrack"
+- Name: Education Edition DLC
+  Albums:
+  - "Minecraft Education: Frozen Planet II (Original Soundtrack)"
+  - "Minecraft Education: Planet Earth III (Original Game Soundtrack)"
 - Name: Bedrock Edition DLC
   Albums:
   - "Minecraft: Dungeons & Dragons (Original Soundtrack)"
   - "Minecraft: Retro Arcade Action (Original Soundtrack)"
   - "Minecraft: Tetris (Original Soundtrack)"
   - "Minecraft: Whimsical Compilation (Original Soundtrack)"
-- Name: A Minecraft Movie
-  Albums: 
-  - "A Minecraft Movie (Original Motion Picture Soundtrack)"
-  - I...Am Steve (Bonus Songs from "A Minecraft Movie" Soundtrack)
-  - "Minecraft: Lava Chicken (Original Game Soundtrack)"
+  - "Minecraft: Hello Kitty and Friends (Original Soundtrack)"
 - Name: Story Mode
   Albums: 
   - "Minecraft: Story Mode (Original Soundtrack)"
@@ -231,6 +234,11 @@ Series:
   - "Minecraft Legends: Fiery Foes (Original Score)"
   - "Minecraft Legends: Laid Back Lutes (Lo-Fi Remix)"
   - "Minecraft: Triple Bundle"
+- Name: A Minecraft Movie
+  Albums: 
+  - "A Minecraft Movie (Original Motion Picture Soundtrack)"
+  - I...Am Steve (Bonus Songs from "A Minecraft Movie" Soundtrack)
+  - "Minecraft: Lava Chicken (Original Game Soundtrack)"
 Description: |-
     Minecraft's official music releases.
     <hr class="split">
