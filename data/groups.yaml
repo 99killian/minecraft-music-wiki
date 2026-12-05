@@ -78,6 +78,11 @@ Series:
   - "Minecraft Live: September 2026 (Original Soundtrack)"
 - Name: Trailer Scores
   Albums:
+  - "Hat Films Presents: The Trailers Vol.1"
+#  - Marvel Minecraft Trailer
+#  - Spider-Man Minecraft Trailer
+#  - Minecraft on Xbox - TU9 Trailer
+#  - Minecon 2013 - Official Opening Theme
   - "Minecraft: Shape Your World"
   - "Minecraft: The Garden Awakens"
   - "Minecraft: Spring To Life"
@@ -86,14 +91,6 @@ Series:
   - "Minecraft: Mounts of Mayhem (Original Trailer Score)"
   - "Minecraft: Chaos Cubed (Original Trailer Score)"
   - "Minecraft Dungeons II: Reveal Trailer (Original Trailer Score)"
-#- Name: Hat Films Trailer Scores
-#  Albums:
-#  - "Hat Films Presents: The Trailers Vol.1"
-#  - Marvel Minecraft Trailer
-#  - Spider-Man Minecraft Trailer
-#  - Minecraft on Xbox - TU9 Trailer
-#  - Minecon 2013 - Official Opening Theme
-#- Name: Modern Trailer Scores
 - Name: LoFi Minecraft Melodies
   Albums:
   - "Minecraft: Soothing Synths (Monolism Remix)"
@@ -191,6 +188,23 @@ Series:
   - "Minecraft: Tetris (Original Soundtrack)"
   - "Minecraft: Whimsical Compilation (Original Soundtrack)"
   - "Minecraft: Hello Kitty and Friends (Original Soundtrack)"
+- Name: Hat Films Trailer Scores
+  Albums:
+  - "Hat Films Presents: The Trailers Vol.1"
+#  - Marvel Minecraft Trailer
+#  - Spider-Man Minecraft Trailer
+#  - Minecraft on Xbox - TU9 Trailer
+#  - Minecon 2013 - Official Opening Theme
+- Name: Modern Trailer Scores
+  Albums:
+  - "Minecraft: Shape Your World"
+  - "Minecraft: The Garden Awakens"
+  - "Minecraft: Spring To Life"
+  - "Minecraft: Chase the Skies (Original Trailer Score)"
+  - "Minecraft: The Copper Age (Original Trailer Score)"
+  - "Minecraft: Mounts of Mayhem (Original Trailer Score)"
+  - "Minecraft: Chaos Cubed (Original Trailer Score)"
+  - "Minecraft Dungeons II: Reveal Trailer (Original Trailer Score)"
 - Name: Story Mode
   Albums: 
   - "Minecraft: Story Mode (Original Soundtrack)"
@@ -210,6 +224,8 @@ Series:
   - "Minecraft Dungeons: Tranquil Beats (Lo-Fi Remix)"
   - Minecraft Dungeons 4xLP
   - "Minecraft Dungeons II: Reveal Trailer (Original Trailer Score)"
+#  - Minecraft Dungeons II (Original Game Soundtrack)
+#  - "Minecraft Dungeons II: The Humblers Awaken (Original Game Soundtrack)"
   - "Minecraft: Triple Bundle"
 - Name: Dungeons I + DLC
   Albums:
@@ -226,6 +242,8 @@ Series:
 - Name: Dungeons II + DLC
   Albums:
   - "Minecraft Dungeons II: Reveal Trailer (Original Trailer Score)"
+#  - Minecraft Dungeons II (Original Game Soundtrack)
+#  - "Minecraft Dungeons II: The Humblers Awaken (Original Game Soundtrack)"
 - Name: Legends
   Albums:
   - "Minecraft Legends: A Legend Begins (Original Score)"
@@ -240,7 +258,7 @@ Series:
   - I...Am Steve (Bonus Songs from "A Minecraft Movie" Soundtrack)
   - "Minecraft: Lava Chicken (Original Game Soundtrack)"
 Description: |-
-    Minecraft's official music releases.
+    Minecraft's official music releases, as well as other music releases made for official Minecraft media
     <hr class="split">
     Minecraft was originally made without any sound at all, but in June 2009 C418 released a video of gameplay edited with sound effects, as well as the track calm1.ogg (better known today as "Minecraft") as background music, a track which would become the primary motif in the game's soundtrack. C418 was hired by Notch to write more music for the game and this music was released in Volumes Alpha and Beta. C418 was Minecraft's main composer for almost a decade in addition to Gareth Coker who created most of the soundtracks for the minigames and several mash-up packs in the Legacy Console Editions, and Antimo and Welles, who composed the soundtrack to Story Mode. After releasing 3 singles in 2018 for the Update Aquatic however, C418 left due to disputes with Microsoft and future OSTs were written by other composers such as Lena Raine and Aaron Cherof. From 2020 onwards the vanilla game has recieved a new soundtrack on a yearly basis, themed around the update or drop released at the time, and spin-off games like Minecraft: Dungeons have their own collection of soundtracks. Official music has also been made for DLCs on the Bedrock Edition Marketplace, Minecraft Live shows, crossover events with other games and more.
 ---
