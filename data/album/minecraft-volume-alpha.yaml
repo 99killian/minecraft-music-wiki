@@ -18,23 +18,15 @@ Cover Artwork:
 - Label: CD
   Directory: cd
   Artists: 
-  - C418
+  - Ghostly International
 - Label: Cassette box
   Directory: cassette-box
   Artists:
-  - C418
+  - Ghostly International
 - Label: Cassette
   Directory: cassette
   Artists:
-  - C418
-- Label: Green Vinyl
-  Directory: green-vinyl
-  Artists:
-  - C418
-- Label: Earth Confetti Vinyl
-  Directory: earth-confetti-vinyl
-  Artists:
-  - C418
+  - Ghostly International
 # Art Tags:
 # - Grass Block
 Groups:
@@ -44,7 +36,6 @@ URLs:
 - https://music.amazon.com/albums/B004R9ADKM?
 - https://music.apple.com/album/minecraft-volume-alpha/1867885113
 - https://deezer.com/album/9236757
-- https://ghostly.com/products/c418-minecraft-volume-alpha
 - https://open.spotify.com/album/3Gt7rOjcZQoHCfnKl5AkK7
 - https://www.youtube.com/playlist?list=OLAK5uy_lNojWuj8PKhbqVFZBpSkUpCYcrJbYt8s4
 Color: '#71b53e'
@@ -59,7 +50,6 @@ Commentary: |-
  Features CD quality music! No more extremely low bitrate youtube videos of the soundtrack!
 
  Features a high quality image of the album cover!
-
  <i>C418:</i> (c418.org)
  This is probably why you’ve come to this website! Minecraft is one of the most popular video games in recent history, and Volume Alpha is the first official soundtrack to the game. Critics like to compare the style of my album to Erik Satie, Roedelius, and Brian Eno. Aphex Twin also once said I stole his style.
 
@@ -92,11 +82,21 @@ Commentary: |-
  ...
 
  Let’s say I made 90 percent of all of the visual designs, like all of the cube stuff. Ghostly basically came in and cleaned up the formatting on the text, because I’m not really good at that stuff. [For the limited edition release], I wanted the lenticular print of the iconic Minecraft block—the grass block with a little bit of dirt on it—to be more 3D, so the cubes are way more 3D than they are on the normal release. I’m really happy with the way it looks.
+ <i>Ghostly International:</i> ([Online Store](https://ghostly.com/products/c418-minecraft-volume-alpha))
+ Minecraft is a dreamscape, a limitless world where anything is possible. Minecraft is a tool, a means of bringing the imagination to life. Minecraft is a community, a platform on which inventive minds of all ages can share their creations and ideas. Minecraft, of course, is also a game, the most popular and best-selling video game of all time. Created in 2009 by Swedish programmer Markus "Notch" Persson, this cultural phenomenon speaks volumes of our current zeitgeist's love for virtual spaces, but its unprecedented success couldn't be pinned on one factor alone. Countless layers of thoughtful artistry flow through Minecraft's singular experience, not the least of which is its transportive soundtrack. And now for the first time since releasing digitally in 2011, the music of Minecraft will be issued on vinyl and CD by Ghostly International.
+
+ Minecraft Volume Alpha, the first installment of a two-part OST, is the work of German composer and musician Daniel Rosenfeld. Using C418 as his moniker, Rosenfeld crafted the sweeping soundtrack and vibrant sound design which helped breathe life into Minecraft's voxel-based universe. Fans and critics were universally enamored with his beatless, nuanced electronic pieces upon release. Popular gaming site Kotaku named it among The Best Game Music of 2011, calling the music "remarkably soothing," and The Guardian has compared Rosenfeld's delicate piano and sparse ambient motifs to legendary artists Erik Satie and Brian Eno. In an interview feature with C418, Polygon distilled Volume Alpha to its essence: "It's not bound by the retro aesthetic of Minecraft's graphics. It transcends them. The album is an attempt to uplift the combined game/music experience into the sublime."
+
+ But for all of the critical praise, C418's crowning achievement has to be his insatiable fan base, the seemingly endless swath of players and listeners who treat his music like gospel. They are exactly who this physical release of the Minecraft soundtrack was conceived for, though Ghostly hopes to bring Rosenfeld's music to a whole new audience as well. As any cursory listen of the touching sounds will reveal, this isn't a record meant solely for lifelong gamers and MineCon diehards; anyone in love with ambient, neo-classical, or minimal music needs to hear Volume Alpha.
+
+ For the soundtrack's physical release, Ghostly has designed standard black vinyl and digipak CD packages around colorful artwork from the digital version. There's also a limited-edition LP that brings some extra magic to the table. Ghostly is thrilled to count this unique collaboration among its already eclectic catalog, and hopes to see the creative inspiration which drives Minecraft and Rosenfeld continue to disperse by virtue of their timeless music.
 Wallpaper File Extension: png
 Wallpaper Artists:
 - Notch
 ---
 Track: Key
+Additional Names:
+- nuance1
 Duration: 1:05
 URLs: 
 - https://www.youtube.com/watch?v=-CKR-McWeYk
@@ -119,6 +119,8 @@ Commentary: |-
  “key” is the song that sort of introduces you to the album, whereas “door” is a little bit of a small medley that welcomes you to the world of Minecraft.
 ---
 Track: Subwoofer Lullaby
+Additional Names:
+- hal1
 Duration: 3:28
 URLs:
 - https://www.youtube.com/watch?v=lXoVugTertI
@@ -139,6 +141,8 @@ Commentary: |-
  Totally worth it though
 ---
 Track: Living Mice
+Additional Names:
+- hal2
 Duration: 2:57
 URLs:
 - https://c418.bandcamp.com/track/living-mice
@@ -161,6 +165,8 @@ Commentary: |-
  “Moog City” is a fun track. Moog actually contacted me on it, telling me how much they liked it. I’m glad they never found out I actually didn’t make it with a Moog  device. I kinda created this song because I ordered a Moog, but I didn’t have it yet.
 ---
 Track: Haggstrom
+Additional Names:
+- hal3
 Duration: 3:24
 URLs: 
 - https://c418.bandcamp.com/track/haggstrom
@@ -172,6 +178,8 @@ Commentary: |-
  When I write music, I don’t consciously consider time signatures. I really just go with whatever feels like a fun vibe if that makes sense? Just saying I ain’t smart, I just smash things together until thing not bad
 ---
 Track: Minecraft
+Additional Names:
+- calm1
 Duration: 4:14
 URLs:
 - https://c418.bandcamp.com/track/minecraft
@@ -185,6 +193,8 @@ Commentary: |-
  “Minecraft” is the first song I ever did for Minecraft. It was extremely ambient and experimental, building up very slowly before vanishing. I like the simple notations of it. In my mind it’s the main song, even if it is really calm. It has sold well on iTunes, so that might be one of the favorites. “Minecraft,” “Sweden” and “Clark” were the ones named “Calm 1, 2, 3.”
 ---
 Track: Oxygène
+Additional Names:
+- nuance2
 Duration: 1:05
 URLs:
 - https://c418.bandcamp.com/track/oxyg-ne
@@ -203,6 +213,8 @@ Commentary: |-
  No reference in here!
 ---
 Track: Mice on Venus
+Additional Names:
+- piano3
 Duration: 4:41
 URLs:
 - https://c418.bandcamp.com/track/mice-on-venus
@@ -214,6 +226,8 @@ Commentary: |-
  “Mice on Venus”, or Mouse on Mars. MOM is a definite inspiration for me, and this album directly. It’s a highly experimental German musician duo that has been super  active in the late 90’s and early 2000’s and I obsessed over their work. The song started as a piano solo, but as game development went on, I added a kind of, uh,  addendum to it. A little cheeky piece that kind of says, Minecraft is also quite silly.
 ---
 Track: Dry Hands
+Additional Names:
+- piano1
 Duration: 1:08
 URLs:
 - https://c418.bandcamp.com/track/dry-hands
@@ -223,6 +237,8 @@ Commentary: |-
  Yep!
 ---
 Track: Wet Hands
+Additional Names:
+- piano2
 Duration: 1:30
 URLs:
 - https://c418.bandcamp.com/track/wet-hands
@@ -232,6 +248,8 @@ Commentary: |-
  And cold too.
 ---
 Track: Clark
+Additional Names:
+- calm2
 Duration: 3:11
 URLs:
 - https://c418.bandcamp.com/track/clark
@@ -273,6 +291,8 @@ Commentary: |-
  “Excuse” was originally intended to be a song for Minecraft’s hell world, the “Nether”. However when I started creating this album, I wanted it to be more than just  carbon copies of what’s in the game. I wanted to give people more. So I ultimately decided that “Excuse” would be one of several exclusive songs only to be found on  this record.
 ---
 Track: Sweden
+Additional Names:
+- calm3
 Duration: 3:35
 URLs:
 - https://c418.bandcamp.com/track/sweden
@@ -309,6 +329,8 @@ Commentary: |-
  I don't know about dogs though..
 ---
 Track: Danny
+Additional Names:
+- hal4
 Duration: 4:14
 URLs:
 - https://c418.bandcamp.com/track/danny

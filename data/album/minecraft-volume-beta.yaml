@@ -14,29 +14,20 @@ Cover Artwork:
 - Label: CD
   Directory: cd
   Artists:
-  - C418
-- Label: Warp Speed Vinyl
-  Directory: warpspeed-vinyl
-  Artists:
-  - C418
-- Label: Lenticular cover and vinyl
-  Directory: lenticular
-  Artists:
-  - C418
+  - Ghostly International
 - Label: Cassette box
   Directory: cassette-box
   Artists:
-  - C418
+  - Ghostly International
 - Label: Cassette
   Directory: cassette
   Artists:
-  - C418
+  - Ghostly International
 # Art Tags:
 # - Grass Block
 Wallpaper File Extension: png
 Wallpaper Artists:
 - Mojang
-- 4J Studios
 Groups:
  - Official Discography
 URLs:
@@ -66,6 +57,10 @@ Commentary: |-
  ...
 
  I released this album in late 2013 when I was about to be doing a gig in Mexico. Every time I think about this album, I get nostalgic about Mexico and how wildly different it is from the life I know from Germany or Canada. Though now that I think about it, I feel like Volume Alpha might be a love record to Europe, while Beta is dedicated to America and Asia. This might sound like gibberish to you, but to me it’s kind of a personal internalized opinion.
+ <i>Ghostly International:</i> ([Online Store](https://ghostly.com/products/minecraft-volume-beta))
+ As C418, composer and producer Daniel Rosenfeld designs sounds to resonate in both physical and pixelated realms. Best known for his original soundtracks to Minecraft, the single best-selling video game of all time, he’s developed a discography of instrumental music over the last decade that traverses electronic pop patterns, neo-classical dreamscapes, and sparse ambient motifs. The latter element has broken from the “8-bit” pigeonholing of game music and earned him accolades that reference artists like Erik Satie (The Guardian) and Brian Eno (VICE). In 2015, after quietly self-releasing Minecraft Volume Alpha and Minecraft Volume Beta, Rosenfeld partnered with Ghostly International to reissue Minecraft Volume Alpha on vinyl and CD. The release garnered attention from proper music critics and the gaming community alike, becoming one of the most sought after records in the Ghostly catalog. Now, following several restocks of Alpha to fervent fan response, it is time for the soundtrack’s second installment to shine. For the legion of listeners and players to, at long last, have Minecraft Volume Beta in tangible formats.
+
+ Originally self-released in 2013, Minecraft Volume Beta was C418’s longest batch of music to date at nearly 140 minutes. The collection features tracks that were "silently" added to Minecraft during its music updates and a few that never officially entered the game. The run time is now adapted to fit the double LP format, while digital downloads include the full set. Rosenfeld’s unmistakable abilities are on display; he creates a sweeping variety of musical ideas that mirror the limitless universe of Minecraft. Ghostly International is thrilled to give this unique collaboration its due treatment and hopes to see the creative inspiration which drives Minecraft and Rosenfeld continue to disperse by virtue of this unexpectedly universal music.
 ---
 Track: Ki
 Duration: 1:32
@@ -77,6 +72,8 @@ Commentary: |-
  “Ki,” like “Key,” on the previous album is an introduction to the album. But this time it’s not quiet, somber and welcoming, but dark and foreboding.
 ---
 Track: Alpha
+Additional Names:
+- credits
 Duration: 10:03
 URLs:
 - https://www.youtube.com/watch?v=q6o7qpPHd7g
@@ -86,12 +83,16 @@ Commentary: |-
  "Alpha” is a medley of past songs. It acts as the score that plays when you “beat” Minecraft, but it also acts as a celebration of past music from Volume Alpha.
 ---
 Track: Dead Voxel
+Additional Names:
+- nether2
 Duration: 4:56
 URLs:
 - https://www.youtube.com/watch?v=j1s5w6E6cT0
 - https://c418.bandcamp.com/track/dead-voxel
 ---
 Track: Blind Spots
+Additional Names:
+- creative2
 Duration: 5:32
 URLs:
 - https://c418.bandcamp.com/track/blind-spots
@@ -107,6 +108,8 @@ URLs:
 - https://www.youtube.com/watch?v=7FiPwdmyFps
 ---
 Track: Moog City 2
+Additional Names:
+- menu2
 Duration: 3:00
 URLs:
 - https://c418.bandcamp.com/track/moog-city-2
@@ -116,12 +119,16 @@ Commentary: |-
  “Moog City 2” is a recreation of “Moog City” from Minecraft Alpha. However this time I actually did use Moog synthesisers, along a lot of other synths that I acquired over the course of making this album.
 ---
 Track: Concrete Halls
+Additional Names:
+- nether1
 Duration: 4:14
 URLs: 
 - https://c418.bandcamp.com/track/concrete-halls
 - https://www.youtube.com/watch?v=CU3ZqbigBoY
 ---
 Track: Biome Fest
+Additional Names:
+- creative1
 Duration: 6:18
 URLs:
 - https://c418.bandcamp.com/track/biome-fest
@@ -133,12 +140,16 @@ Commentary: |-
  “Biome Fest” is a song that I created when Minecraft Alpha was done, but I felt it had no place anywhere in the game, until the creative mode was sort of reintroduced to the game. It’s one of my favourite songs I’ve ever created. I do love minimalism and achieving tones with just very few notes, and I think this song does that extremely well.
 ---
 Track: Mutation
+Additional Names:
+- menu1
 Duration: 3:05
 URLs:
 - https://c418.bandcamp.com/track/mutation
 - https://www.youtube.com/watch?v=U2D8YssH7EU
 ---
 Track: Haunt Muskie
+Additional Names:
+- creative3
 Duration: 6:01
 URLs:
 - https://c418.bandcamp.com/track/haunt-muskie
@@ -148,6 +159,8 @@ Commentary: |-
  “Haunt Muskie”, if I remember correctly, an anagram for Hatsune Miku. Not entirely sure why anymore, but there you go. This song is very nostalgic for me, and I didn’t expect anyone to like it but just me. It turns out it is a little bit popular though. There was this fairly old video game I used to like. Some game where you solve puzzles of broken rollercoasters you have to fix. The music wasn’t particularly good, but the emotion it carried was something I always remembered. “Haunt Muskie” is what I remember that music to be.
 ---
 Track: Warmth
+Additional Names:
+- nether3
 Duration: 3:59
 URLs:
 - https://c418.bandcamp.com/track/warmth
@@ -157,12 +170,16 @@ Commentary: |-
  “Warmth” plays in the game’s hell. Or as it is called in Minecraft,  “Nether”. This song tries to play with the idea that even hell isn’t all bad, and there’s good things to be found. But it’s still a very harsh environment.
 ---
 Track: Floating Trees
+Additional Names:
+- menu4
 Duration: 4:04
 URLs:
 - https://c418.bandcamp.com/track/floating-trees
 - https://www.youtube.com/watch?v=1JsoFfSiDz4
 ---
 Track: Aria Math
+Additional Names:
+- creative4
 Duration: 5:10
 URLs:
 - https://c418.bandcamp.com/track/aria-math
@@ -178,12 +195,16 @@ URLs:
 - https://www.youtube.com/watch?v=skvmfuYLZqU
 ---
 Track: Ballad of the Cats
+Additional Names:
+- nether4
 Duration: 4:35
 URLs:
 - https://c418.bandcamp.com/track/ballad-of-the-cats
 - https://www.youtube.com/watch?v=a_ivGUneSVo
 ---
 Track: Taswell
+Additional Names:
+- creative6
 Duration: 8:35
 URLs:
 - https://c418.bandcamp.com/track/taswell
@@ -193,6 +214,8 @@ Commentary: |-
  “Taswell” is a farewell to a friend I only met for a little bit, but they passed away faster than anyone could have imagined. It was shocking, but I didn’t want to remember them for their death, but the happiness they showed every day of their life.
 ---
 Track: Beginning 2
+Additional Names:
+- menu3
 Duration: 2:56
 URLs:
 - https://c418.bandcamp.com/track/beginning-2
@@ -202,6 +225,8 @@ Commentary: |-
  “Beginning 2” is just like “Beginning” on Alpha, perhaps the end to the album, or just the beginning. This album is now in the progress of changing tone rapidly, but not before going to “The End.”
 ---
 Track: Dreiton
+Additional Names:
+- creative5
 Duration: 8:17
 URLs:
 - https://c418.bandcamp.com/track/dreiton
@@ -211,6 +236,8 @@ Commentary: |-
  “Dreiton” is a remembrance of the times when I wrote albums like Zweitonegoismus. When I was still scared to embrace minimalism and simplicity in music. When I was still keen on making my music as crazy and varied as possible. Turns out there was no reason to have such a fear. And with “Dreiton”, the are essentially only two sections on a song that clocks in at over 8 minutes. I hope I accomplished to have repetition that nonetheless isn’t boring in any way. Like all the other “creative mode” songs, this one is also about the awe of the creativity to be found in Minecraft. At minute 7, the song abruptly builds up to nothing and fades away. Sometimes creativity doesn’t need to have a reason. Sometimes you just build.
 ---
 Track: The End
+Additional Names:
+- end
 Duration: 15:04
 URLs:
 - https://c418.bandcamp.com/track/the-end
