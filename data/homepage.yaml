@@ -1,8 +1,13 @@
 Homepage: Homepage
+Sidebar Content: |-
+    <h1>Get involved!</h1>
+    - [[static:feedback|Send feedback, fixes, and suggestions!]]
 Navbar Links:
 - '[[static:about|About]]'
 - '[[static:feedback|Feedback]]'
 - '[[listing-index:-|Listings]]'
+- '[[news-index:-|News]]'
+- '[[update-index:-|Changelog]]'
 ---
 Row: actions
 Actions:
