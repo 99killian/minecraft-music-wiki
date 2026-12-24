@@ -64,6 +64,9 @@ Commentary: |-
 ---
 Track: Ki
 Duration: 1:32
+Referenced Tracks:
+- Key
+#- Concrete Halls
 URLs: 
 - https://www.youtube.com/watch?v=92nm3GdTc8E
 - https://c418.bandcamp.com/track/ki
@@ -75,6 +78,12 @@ Track: Alpha
 Additional Names:
 - credits
 Duration: 10:03
+Referenced Tracks:
+- Minecraft
+- Battlemode 2
+- Mice on Venus
+- Moog City
+- Sweden
 URLs:
 - https://www.youtube.com/watch?v=q6o7qpPHd7g
 - https://c418.bandcamp.com/track/alpha
@@ -85,6 +94,11 @@ Commentary: |-
 Track: Dead Voxel
 Additional Names:
 - nether2
+Referenced Tracks:
+- Beginning
+#- Concrete Halls
+Sampled Tracks:
+- Lava pops
 Duration: 4:56
 URLs:
 - https://www.youtube.com/watch?v=j1s5w6E6cT0
@@ -110,6 +124,8 @@ URLs:
 Track: Moog City 2
 Additional Names:
 - menu2
+Referenced Tracks:
+- Moog City
 Duration: 3:00
 URLs:
 - https://c418.bandcamp.com/track/moog-city-2
@@ -122,6 +138,8 @@ Track: Concrete Halls
 Additional Names:
 - nether1
 Duration: 4:14
+#Sampled Tracks
+#- Ghast cries
 URLs: 
 - https://c418.bandcamp.com/track/concrete-halls
 - https://www.youtube.com/watch?v=CU3ZqbigBoY
@@ -142,6 +160,8 @@ Commentary: |-
 Track: Mutation
 Additional Names:
 - menu1
+Referenced Tracks:
+- Minecraft
 Duration: 3:05
 URLs:
 - https://c418.bandcamp.com/track/mutation
@@ -151,6 +171,8 @@ Track: Haunt Muskie
 Additional Names:
 - creative3
 Duration: 6:01
+Referenced Tracks:
+- Équinoxe
 URLs:
 - https://c418.bandcamp.com/track/haunt-muskie
 - https://www.youtube.com/watch?v=YYfBJBj3emg
@@ -173,6 +195,8 @@ Track: Floating Trees
 Additional Names:
 - menu4
 Duration: 4:04
+Referenced Tracks:
+- Subwoofer Lullaby
 URLs:
 - https://c418.bandcamp.com/track/floating-trees
 - https://www.youtube.com/watch?v=1JsoFfSiDz4
@@ -198,6 +222,8 @@ Track: Ballad of the Cats
 Additional Names:
 - nether4
 Duration: 4:35
+Sampled Tracks:
+- Ghast cries
 URLs:
 - https://c418.bandcamp.com/track/ballad-of-the-cats
 - https://www.youtube.com/watch?v=a_ivGUneSVo
@@ -206,6 +232,8 @@ Track: Taswell
 Additional Names:
 - creative6
 Duration: 8:35
+Sampled Tracks:
+- impostor syndrome
 URLs:
 - https://c418.bandcamp.com/track/taswell
 - https://www.youtube.com/watch?v=kXPNWJtC7gs
@@ -217,6 +245,8 @@ Track: Beginning 2
 Additional Names:
 - menu3
 Duration: 2:56
+Referenced Tracks:
+- Beginning
 URLs:
 - https://c418.bandcamp.com/track/beginning-2
 - https://www.youtube.com/watch?v=ZayVhzI8ANE
@@ -239,6 +269,16 @@ Track: The End
 Additional Names:
 - end
 Duration: 15:04
+Sampled Tracks:
+- Minecraft
+- Cat
+- Haggstrom
+- Dry Hands
+- Wet Hands
+- Subwoofer Lullaby
+- Oxygène
+- Danny
+- Sweden
 URLs:
 - https://c418.bandcamp.com/track/the-end
 - https://www.youtube.com/watch?v=HMFlksIzpkE
@@ -249,6 +289,8 @@ Commentary: |-
 Track: Chirp
 Duration: 3:07
 Color: '#ff0004'
+Sampled Tracks:
+- Bossa Nova Style
 URLs:
 - https://c418.bandcamp.com/track/chirp
 - https://www.youtube.com/watch?v=haqAwYh5WGw
@@ -260,6 +302,8 @@ Track: Wait
 Additional Names:
 - where are we now
 Duration: 4:14
+Referenced Tracks:
+- Minecraft
 Color: '#638ecb'
 URLs:
 - https://c418.bandcamp.com/track/wait
@@ -282,12 +326,18 @@ URLs:
 Track: Strad
 Duration: 3:08
 Color: '#ffffff'
+Referenced Tracks:
+- Minecraft
 URLs:
 - https://c418.bandcamp.com/track/strad
 - https://www.youtube.com/watch?v=x6N52XRku8A
 ---
 Track: Eleven
 Duration: 1:11
+Referenced Tracks:
+- Minecraft
+Sampled Tracks:
+- "11"
 URLs:
 - https://c418.bandcamp.com/track/eleven
 - https://www.youtube.com/watch?v=IVlOByjuE0c
@@ -295,6 +345,8 @@ URLs:
 Track: Ward
 Duration: 4:10
 Color: '#8ec600'
+Referenced Tracks:
+- "Piano Sonata No. 2 in B♭ minor, Op. 35 - III Marche Funebre: Lento"
 URLs:
 - https://c418.bandcamp.com/track/ward
 - https://www.youtube.com/watch?v=ARFf0mnEsV4
@@ -316,12 +368,16 @@ URLs:
 Track: Far
 Duration: 3:12
 Color: '#00ff90'
+Referenced Tracks:
+- Minecraft
 URLs:
 - https://c418.bandcamp.com/track/far
 - https://www.youtube.com/watch?v=J3CD2423Aww
 ---
 Track: Intro
 Duration: 4:36
+Sampled Tracks:
+#- Semantic Satiation
 URLs:
 - https://c418.bandcamp.com/track/intro
 - https://www.youtube.com/watch?v=fBvwipWtHoU&

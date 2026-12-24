@@ -159,18 +159,6 @@ Artists:
 URLs:
 - https://minecraft.wiki/images/Cave16.ogg?5b34f
 ---
-Track: Wololo (Evoker prepare)
-Duration: 0:02
-Artists:
-- Chris Rippy
-URLs:
-- https://minecraft.wiki/w/File:Evoker_prepare_wololo.ogg
-Commentary: |-
- <i>Chris Rippy:</i> ([The Life & Times of Video Games: 22 - Wololo](https://lifeandtimes.games/episodes/files/22))
- But then all the voices, that's probably — all the voices in the gamer are pretty much me, and then a completely invented language for that game, for Age of Empires I.
- <i>Jens Bergensten:</i> ([Meet the Evoker](https://www.minecraft.net/en-us/article/meet-evoker))
- When I added the arms for the spellcasting animation it just looked so funny. We were all joking about how it looked like the priests in Age of Empires, so we started making the priest’s “wololo” noise when we saw them holding up their arms. And since Age of Empires is a Microsoft branded IP and we are also a Microsoft IP now, we were able to get the actual sound effect from Age of Empires too – so it’s exactly the same sound effect!
----
 Track: Cave 17
 Duration: 0:12
 Artists:
@@ -278,33 +266,12 @@ URLs:
 ---
 Section: Tracks previously featured in Minecraft Java/Bedrock
 ---
-Track: Birds Screaming Loop
-Duration: 0:45
-Artists:
-- C418
-URLs:
-- https://minecraft.wiki/images/Birds_screaming_loop.ogg?4364b
----
 Track: Cave Chimes
 Duration: 1:00
 Artists:
 - C418
 URLs:
 - https://minecraft.wiki/images/Cave_chimes.ogg?4364b
----
-Track: Ocean
-Duration: 1:00
-Artists:
-- C418
-URLs:
-- https://minecraft.wiki/images/Ocean.ogg?4364b
----
-Track: Waterfall
-Duration: 0:05
-Artists:
-- C418
-URLs:
-- https://minecraft.wiki/images/Waterfall.ogg?4364b
 ---
 Track: Wet Hands (Alpha v1.0.14 version)
 Duration: 1:28
@@ -354,41 +321,6 @@ Artists:
 - Unknown
 URLs:
 - https://minecraft.wiki/w/File:Papaya.ogg
----
-Track: Arboretum ambience
-Duration: 0:45
-Artists:
-- Unknown
-URLs:
-- https://minecraft.wiki/w/File:Arboretum_ambience.ogg
----
-Track: Corruption ambience
-Duration: 0:43
-Artists:
-- Unknown
-URLs:
-- https://minecraft.wiki/w/File:Corruption_ambience.ogg
----
-Track: Fields ambience
-Duration: 0:45
-Artists:
-- Unknown
-URLs:
-- https://minecraft.wiki/w/File:Fields_ambience.ogg
----
-Track: Hash ambience
-Duration: 0:56
-Artists:
-- Unknown
-URLs:
-- https://minecraft.wiki/w/File:Hash_ambience.ogg
----
-Track: Wasteland ambience
-Duration: 0:43
-Artists:
-- Unknown
-URLs:
-- https://minecraft.wiki/w/File:Wasteland_ambience.ogg
 ---
 Track: And Action!
 Duration: 1:52
@@ -989,3 +921,31 @@ Artists:
 - Takahiro Kai
 URLs:
 - https://www.youtube.com/watch?v=AXCRR9FAKx0
+---
+Section: Other sounds originating in Minecraft
+---
+Track: Arrow (Old)
+Duration: 0:01
+Artists:
+- C418
+URLs:
+- https://minecraft.wiki/images/Arrow_Old.ogg?548d5&format=original
+---
+Track: Lava pops
+Duration: 0:08
+Artists:
+- C418
+URLs:
+- https://minecraft.wiki/images/Lava.ogg?18b2f&format=original
+---
+Track: Ghast cries
+Duration: 0:01
+Artists:
+- C418
+Contributors:
+- C418's cat
+URLs:
+- https://minecraft.wiki/w/Category:Ghast_sounds
+Commentary: |-
+ <i>C418:</i> ([I am the composer and sound designer of Minecraft. AMA](https://www.reddit.com/r/IAmA/s/8N5yK8PgTq))
+ Well, to make this story short, my cat has this interesting behaviour of sounding very human if you disturb him while he's sleeping. It just so happens that a microphone was next to him when he complained.
