@@ -1,0 +1,13 @@
+Wiki Update: all i want for christmas is MC-258750 being fixed
+Main Update: false
+Date: December 24, 2026
+---
+Section: "album" addition
+Changes: |-
+ - added [[album:references-beyond-minecraft]]
+---
+Section: data changes
+Changes: |-
+ - started adding referencing and sampling data to the wiki, beginning with [[artist:c418]]'s tracks and albums.
+ - reogranisation in [[album:unreleased-tracks]], including a new section for non-music game sounds that are sampled in something.
+   - added new unreleased tracks: [[track:arrow-old]], [[track:lava-pops]] and [[track:ghast-cries]]
